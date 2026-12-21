@@ -2,7 +2,11 @@
 
 <img src="assets/hero.svg" alt="veniplex" width="80%">
 
-<br><br>
+<br>
+
+---
+
+<br>
 
 <a href="https://github.com/veniplex/decky"><img src="assets/decky.svg" alt="Decky. Open source software for your Stream Deck." width="80%"></a>
 
