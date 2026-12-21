@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="veniplex" width="100%">
+<img src="assets/hero.svg" alt="veniplex" width="80%">
 
 <br><br>
 
-<a href="https://github.com/veniplex/decky"><img src="assets/decky.svg" alt="Decky. Open source software for your Stream Deck." width="100%"></a>
+<a href="https://github.com/veniplex/decky"><img src="assets/decky.svg" alt="Decky. Open source software for your Stream Deck." width="80%"></a>
 
 No account, no store, no telemetry. Four buddies live on your keys and fall asleep when you leave.
 
@@ -12,7 +12,7 @@ No account, no store, no telemetry. Four buddies live on your keys and fall asle
 
 <br>
 
-<a href="https://github.com/veniplex/marvel-cinematic-universe-guide"><img src="assets/mcu-guide.svg" alt="MCU Guide. Every film, series and special, in the right order." width="100%"></a>
+<a href="https://github.com/veniplex/marvel-cinematic-universe-guide"><img src="assets/mcu-guide.svg" alt="MCU Guide. Every film, series and special, in the right order." width="80%"></a>
 
 Follow the story as it happens or by release date, track what you have watched, and pick up where you left off.
 
