@@ -30,7 +30,7 @@ Decky is a beta for Windows 10 and 11, tested with the Stream Deck MK.2. macOS a
 
 <br>
 
-<a href="https://github.com/veniplex/marvel-cinematic-universe-guide"><img src="assets/mcu-guide.svg" alt="MCU Guide. Every film, series and special, in the right order." width="80%"></a>
+<a href="https://github.com/veniplex/marvel-cinematic-universe-guide"><img src="assets/mcu-guide.svg" alt="Marvel Cinematic Universe Guide. Every film, series and special, in the right order." width="80%"></a>
 
 ### The whole Marvel story on one timeline
 
