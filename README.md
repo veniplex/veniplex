@@ -12,11 +12,19 @@ No account, no store, no telemetry. Four buddies live on your keys and fall asle
 
 <br>
 
+---
+
+<br>
+
 <a href="https://github.com/veniplex/marvel-cinematic-universe-guide"><img src="assets/mcu-guide.svg" alt="MCU Guide. Every film, series and special, in the right order." width="80%"></a>
 
 Follow the story as it happens or by release date, track what you have watched, and pick up where you left off.
 
 <b><a href="https://www.mcu.guide">Open mcu.guide</a></b> &nbsp;&nbsp;&nbsp; <a href="https://github.com/veniplex/marvel-cinematic-universe-guide">View the code</a>
+
+<br>
+
+---
 
 <br>
 
